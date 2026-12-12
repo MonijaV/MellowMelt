@@ -1,0 +1,249 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "Custom-Cake-.###",
+ "creation": "2026-12-12 10:32:30.466240",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_quac",
+  "customer",
+  "contact_person",
+  "email_address",
+  "contact_number",
+  "order_requirements_section",
+  "occassion",
+  "required_delivery_date",
+  "delivery_type",
+  "delivery_address",
+  "cake_specifications_section",
+  "cake_item",
+  "quantity",
+  "cake_type",
+  "cake_filling",
+  "decoration_type",
+  "cake_message",
+  "decoration_requirements",
+  "reference_image",
+  "special_instructions",
+  "quotation_details_section",
+  "quotation",
+  "order_tracking_section",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_quac",
+   "fieldtype": "Section Break",
+   "label": "CUSTOMER DETAILS"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Link",
+   "label": "Contact Person",
+   "options": "Contact"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "required_delivery_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Required Delivery Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "occassion",
+   "fieldtype": "Select",
+   "label": "Occassion",
+   "options": "\nBirthday\nWedding\nAnniversary\nCorporate Event\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_number",
+   "fieldtype": "Data",
+   "label": "Contact Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "order_requirements_section",
+   "fieldtype": "Section Break",
+   "label": "ORDER REQUIREMENTS"
+  },
+  {
+   "fieldname": "delivery_type",
+   "fieldtype": "Select",
+   "label": "Delivery Type",
+   "options": "\nPickup\nDelivery",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.delivery_type == \"Delivery\"",
+   "fieldname": "delivery_address",
+   "fieldtype": "Data",
+   "label": "Delivery Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cake_specifications_section",
+   "fieldtype": "Section Break",
+   "label": "CAKE SPECIFICATIONS"
+  },
+  {
+   "fieldname": "cake_item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cake Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cake_type",
+   "fieldtype": "Select",
+   "label": "Cake Type",
+   "options": "\nBirthday\nWedding\nAnniversary\nCorporate Event\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cake_filling",
+   "fieldtype": "Select",
+   "label": "Cake Filling",
+   "options": "\nVanilla\nChocolate\nStrawberry\nButterscotch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "decoration_type",
+   "fieldtype": "Select",
+   "label": "Decoration Type",
+   "options": "\nSimple\nTheme\nPremium",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cake_message",
+   "fieldtype": "Data",
+   "label": "Cake Message"
+  },
+  {
+   "fieldname": "decoration_requirements",
+   "fieldtype": "Small Text",
+   "label": "Decoration Requirements"
+  },
+  {
+   "fieldname": "reference_image",
+   "fieldtype": "Attach",
+   "label": "Reference Image"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Small Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "quotation_details_section",
+   "fieldtype": "Section Break",
+   "label": "QUOTATION DETAILS"
+  },
+  {
+   "fieldname": "quotation",
+   "fieldtype": "Link",
+   "label": "Quotation",
+   "options": "Quotation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "order_tracking_section",
+   "fieldtype": "Section Break",
+   "label": "ORDER TRACKING"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Awaiting Quotation\nCreated & Awaiting Approval\nAwaiting Advance Payment\nConfirmed\nIn Production\nReady For Pickup\nCompleted\nCancelled",
+   "read_only": 1,
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-12 17:20:14.558122",
+ "modified_by": "Administrator",
+ "module": "Mellowmelt",
+ "name": "Custom Cake Order",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Blue",
+   "title": "Awaiting Quotation"
+  },
+  {
+   "color": "Gray",
+   "title": "Created & Awaiting Approval"
+  },
+  {
+   "color": "Light Blue",
+   "title": "Awaiting Advance Payment"
+  },
+  {
+   "color": "Green",
+   "title": "Confirmed"
+  },
+  {
+   "color": "Orange",
+   "title": "In Production"
+  },
+  {
+   "color": "Pink",
+   "title": "Ready for Pickup"
+  },
+  {
+   "color": "Purple",
+   "title": "Completed"
+  },
+  {
+   "color": "Red",
+   "title": "Cancelled"
+  }
+ ]
+}

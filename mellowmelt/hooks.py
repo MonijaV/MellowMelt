@@ -279,3 +279,24 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+doc_events = {
+	"Quotation": {
+		"on_submit": "mellowmelt.quotation_events.update_custom_cake_order_on_submit",
+        "on_cancel": "mellowmelt.quotation_events.update_custom_cake_order_on_cancel"
+	},
+    "Sales Order": {
+        "on_submit": "mellowmelt.sales_order_events.update_custom_cake_order_on_submit",
+        "on_cancel": "mellowmelt.sales_order_events.update_custom_cake_order_on_cancel"
+    },
+    "Work Order" : {
+            "on_submit" : "mellowmelt.work_order_events.update_cake_order_on_submit"
+    },
+    "Delivery Note": {
+        "on_submit": "mellowmelt.delivery_note_events.update_custom_cake_order_on_submit"
+    },
+    "Stock Entry": {
+        "on_submit": "mellowmelt.stock_entry_events.update_cake_order_on_manufacture"
+    }
+}
+
