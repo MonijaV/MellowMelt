@@ -1,6 +1,6 @@
 # MellowMelt – Bakery Management Custom App
 
-## Project Overview
+## Business Overview
 
 MellowMelt is a bakery business with an in-house manufacturing kitchen and a retail outlet. This project extends ERPNext with bakery-specific functionality to manage personalized cake orders, customization pricing, quotation generation, and order tracking.
 
